@@ -1,0 +1,196 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    color: var(--neutral-grey-dark);
+    background-color: #FAFAFA;
+}
+
+/* Layout System */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-4);
+}
+
+.grid {
+    display: grid;
+    gap: var(--space-6);
+}
+
+.grid-cols-1 { grid-template-columns: repeat(1, 1fr); }
+.grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-4 { gap: var(--space-4); }
+
+/* Navigation */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-4) var(--space-8);
+    background: var(--neutral-white);
+    border-bottom: 1px solid var(--neutral-grey-light);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: var(--shadow-sm);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-weight: var(--font-bold);
+    font-size: var(--text-lg);
+    color: var(--primary-deep-blue);
+    text-decoration: none;
+}
+
+.logo-mark {
+    width: 32px;
+    height: 32px;
+    background: var(--primary-turquoise);
+    border-radius: 50%;
+    margin-right: var(--space-3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.navbar-nav {
+    display: flex;
+    gap: var(--space-6);
+    list-style: none;
+}
+
+.navbar-nav a {
+    color: var(--neutral-grey-dark);
+    text-decoration: none;
+    font-weight: var(--font-medium);
+    transition: color 0.2s ease;
+}
+
+.navbar-nav a:hover {
+    color: var(--primary-turquoise);
+}
+
+/* Section Styling */
+.section {
+    padding: var(--space-12) 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: var(--space-8);
+}
+
+.section-title {
+    font-size: var(--text-3xl);
+    font-weight: var(--font-bold);
+    color: var(--primary-deep-blue);
+    margin-bottom: var(--space-4);
+}
+
+.section-subtitle {
+    font-size: var(--text-lg);
+    color: var(--neutral-grey-medium);
+}
+
+.component-showcase {
+    background: var(--neutral-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    margin-bottom: var(--space-8);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Accessibility utilities */
+.sr-only {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+.sr-skip {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--primary-deep-blue);
+    color: var(--neutral-white);
+    padding: 8px 12px;
+    border-radius: 0 0 4px 0;
+    transition: top 0.2s ease;
+}
+.sr-skip:focus {
+    top: 0;
+}
+
+.component-title {
+    font-size: var(--text-xl);
+    font-weight: var(--font-bold);
+    color: var(--primary-deep-blue);
+    margin-bottom: var(--space-4);
+    border-bottom: 2px solid var(--primary-light-turquoise);
+    padding-bottom: var(--space-2);
+}
+
+.component-description {
+    color: var(--neutral-grey-medium);
+    margin-bottom: var(--space-6);
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .grid-cols-2,
+    .grid-cols-3,
+    .grid-cols-4 {
+        grid-template-columns: 1fr;
+    }
+    
+    .navbar {
+        flex-direction: column;
+        gap: var(--space-4);
+        padding: var(--space-4);
+    }
+    
+    .navbar-nav {
+        flex-direction: column;
+        gap: var(--space-2);
+        width: 100%;
+        text-align: center;
+    }
+    
+    .section {
+        padding: var(--space-8) 0;
+    }
+    
+    .component-showcase {
+        padding: var(--space-4);
+    }
+    
+    .section-title {
+        font-size: var(--text-2xl);
+    }
+} 

@@ -1,0 +1,83 @@
+Brand
+	Logo and Brand Mark
+	Brand Values
+
+Color Palette
+	Primary Colors
+	Accent Colors
+	Semantic Colors
+
+Typography
+	Type Scale
+	Font Weights
+
+Components
+	Buttons
+
+Form Components
+	Input Fields
+	Checkboxes & Radio Buttons
+
+Data Display
+	Advanced Tables
+	Charts & Data Visualization
+	Search & Filter Interface
+	List Views with Bulk Actions
+	Advanced Table Features
+	Calendar Components
+
+Dashboard Components
+	KPI Cards with Trends
+	Mini Charts & Sparklines
+	Status Dashboard
+	Real-time Data Display
+	Notification Center
+
+User Management
+	Permission States
+	User Role Indicators
+	Team and Organization Selectors
+	Billing and Subscription Components
+
+Interactive Components
+	Sliders and Range Inputs
+	Rating Components
+	Tags and Chips
+	Copy to Clipboard
+	Drag & Drop
+	Sortable Lists
+	Context Menus
+
+Feedback Components
+	Toast Notifications
+	Modal Dialogs
+
+Responsive Patterns
+	Mobile Drawer Navigation
+	Responsive Data Tables
+	Touch Friendly Controls
+	Mobile-Specific Layouts
+	Responsive Breakpoints
+
+Advanced Interaction Patterns
+	Command Palette (Cmd+K interface)
+	Infinite Scroll
+	Virtual Scrolling
+	Progressive Disclosure
+	Onboarding Flows
+
+Utility Components
+	Dividers & Separators
+	Timeline Components
+	Tree View
+	Comparison Tables
+
+State Management
+	Offline Indicators
+	Coming Soon States
+	404 & Error Pages
+	Success Confirmation Pages
+
+Documentation and Governance
+	Design Tokens
+	Accessibility Standards

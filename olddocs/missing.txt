@@ -1,0 +1,44 @@
+
+Context Menus - isn't exact list of things, need to change, but the menu part works
+Toast Notifications - aren't buttons, need to change it from load
+Modal Dialogs - Buttons are too wide
+Responsive Data Tables
+Swipe Gestures
+Responsive Breakpoints - redo this
+Command Palette Button needs to be recentered
+Infinite Scroll
+Virtual Scrolling
+Onboarding Flows - add Setup Wizard button next to New Feature Tour
+Vertical Timeline
+Horizontal Timeline
+Product Features Comparison
+Quick Feature Matrix
+Network Status Widget
+Maintenance Mode Alert Banner
+Maintenance Mode Page
+Maintenance Status Dashboard
+Coming Soon States
+Coming Soon Landing Page
+Feature Coming Soon Cards
+Launch Notification Modal - Have no idea what it is supposed to look like - just put placeholder for now
+404 Not Found Page
+500 Server Error Page
+403 Access Denied Page
+Order Confirmation Page
+Account Created Success
+Animation & Transition Guidelines
+Spacing System
+Usage Guidelines
+Elevation & Depth System
+Z-Index Hierarchy
+Focus Indicators
+Screen Reader Utilities & ARIA Patterns
+Screen Reader Classes
+Common ARIA Patterns
+Color Contrast & WCAG Compliance
+Brand Color Compliance
+Keyboard Shortcuts & Power User Features
+Focus Trap Patterns
+Modal Accessibility Pattern
+Implementation Example
+Accessibility Checklist
